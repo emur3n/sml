@@ -1,0 +1,18 @@
+pydub
+pygame
+numpy
+pygame
+pyaudio
+pulsectl
+soundfile
+scipy
+
+# Linux media controls
+dbus-python
+PyGObject
+
+# macOS media controls (optional)
+# pyobjc-framework-MediaPlayer
+
+# Windows media controls (optional)
+# winsdk

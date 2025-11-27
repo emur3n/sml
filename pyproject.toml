@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sml"
+version = "0.1.0"
+description = "Simple Media Library - Audio Library with Visualizer and Reference Player"
+readme = "README.md"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: GPLv2 License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "pygame",
+    "numpy",
+    "pyaudio",
+    "pulsectl",
+    "pympris",
+]
+
+[project.scripts]
+sml-visualizer = "sml.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
